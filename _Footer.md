@@ -1,1 +1,1 @@
-**© 2020** by _Heart & Trust Music Engraving_
+**© 2020** by _»Heart & Trust Music Engraving«_ **●**
